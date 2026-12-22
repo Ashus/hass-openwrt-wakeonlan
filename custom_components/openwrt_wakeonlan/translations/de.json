@@ -1,0 +1,28 @@
+{
+  "title": "OpenWrt Wake-on-LAN",
+  "config": {
+    "step": {
+      "user": {
+        "title": "SSH-Verbindung zum Router",
+        "description": "Stelle eine Verbindung zu deinem OpenWrt-Router her, um die Geräteliste abzurufen.",
+        "data": {
+          "ssh_host": "SSH-Host",
+          "ssh_user": "SSH-Benutzername",
+          "ssh_key": "Pfad zum privaten SSH-Schlüssel"
+        }
+      },
+      "select_device": {
+        "title": "Gerät und Netzwerkschnittstelle auswählen",
+        "description": "Wähle die MAC-Adresse eines bekannten Geräts und eine Netzwerkschnittstelle deines Routers aus.",
+        "data": {
+          "device": "Gerät",
+          "interface": "Netzwerkschnittstelle"
+        }
+      }
+    },
+    "error": {
+      "ssh_failed": "SSH-Verbindung fehlgeschlagen. Prüfe deine Zugangsdaten.",
+      "no_data": "Die Geräteliste konnte nicht vom Router abgerufen werden."
+    }
+  }
+}
